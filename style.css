@@ -1,0 +1,72 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: #f4f7fa;
+    padding-top: 75px;
+}
+
+.bg-gradient {
+    background: #2575fc;
+    padding: 70px 20px;
+    color: #fff;
+    text-align: center;
+}
+
+.profile-img {
+    width: 140px;
+    height: 140px;
+    object-fit: cover;
+    object-position: top;
+    border-radius: 50%;
+    border: 4px solid #fff;
+}
+
+.section {
+    padding: 60px 0;
+}
+
+.section-title {
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.edu-item {
+    padding: 15px;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.05);
+}
+
+.progress {
+    height: 14px;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.progress-bar {
+    background: #2575fc;
+}
+
+.accordion-button {
+    font-weight: 600;
+}
+
+.navbar {
+    background: #fff;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    padding: 10px 0;
+}
+
+.nav-link {
+    color: #555 !important;
+    margin: 0 8px;
+    transition: color 0.3s;
+}
+
+.nav-link:hover {
+    color: #2575fc !important;
+}
+
+@media (max-width: 768px) {
+    .section { padding: 50px 15px; }
+    .profile-img { width: 120px; height: 120px; }
+}
